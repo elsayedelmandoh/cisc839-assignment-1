@@ -11,6 +11,7 @@
 - [setup](#setup)
 - [usage](#usage)
 - [deliverables](#deliverables)
+- [references](#references)
 - [contributing](#contributing)
 - [author](#author)
 
@@ -92,6 +93,17 @@ docs/02-deliverables/
   A1_Replication_Elmandoua_elsayed.zip     -- replication package (notebooks + excel log)
   AI_Prompt_Log_Elmandoua_elsayed.xlsx     -- ai prompt log (purpose, prompt, how used)
 ```
+
+## references
+
+full references are in [`docs/00-assignment1/01-references.md`](docs/00-assignment1/01-references.md).
+
+| # | reference |
+|---|-----------|
+| [1] | hao li et al. *aidev: studying ai coding agents on github*. arXiv:2602.09185. [dataset](https://huggingface.co/datasets/hao-li/AIDev) |
+| [2] | hao li et al. *the rise of ai teammates in software engineering (se) 3.0*. arXiv:2507.15003 |
+| [3] | *understanding dominant themes in reviewing agentic ai-authored code* (paper 05, msr'26). arXiv:2601.19287 |
+| [4] | cisc839 assignment 1 spec. queen's university, 2026 |
 
 ## contributing
 
