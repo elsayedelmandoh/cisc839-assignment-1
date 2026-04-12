@@ -14,7 +14,7 @@ hao li, haoxiang zhang, ahmed e. hassan.
 *arxiv preprint*, arXiv:2507.15003, 2025.
 https://arxiv.org/abs/2507.15003
 
-## reviewed paper (part 1)
+## reviewed paper (part 01)
 
 **[3] understanding dominant themes in reviewing agentic ai-authored code** (paper 05)
 msr'26 mining challenge.
@@ -27,7 +27,7 @@ https://arxiv.org/abs/2601.19287
 queen's university, school of computing, 2026.
 `docs/00-assignment1/CISC839 Assignment 1.pdf`
 
-## tools and libraries
+## stack
 
 **[5] python 3.12** -- https://www.python.org
 
