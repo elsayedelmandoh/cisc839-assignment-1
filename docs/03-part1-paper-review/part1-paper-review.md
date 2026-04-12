@@ -21,8 +21,7 @@ Q2: How do the authors prepare the data to answer their analytical questions?
 4. To analyze outcomes (RQ3), they defined "rejected" PRs as those with a valid closed_at entry but a null merged_at value, while "accepted" PRs had both valid entries[5].
 
 
-Q3: What are the two most critical limitations of the study? (methodology, hypothesis, data
-quality, etc.)
+Q3: What are the two most critical limitations of the study? (methodology, hypothesis, data quality, etc.)
 
 Data Quality (Definition of Rejection): Categorizing a PR as "rejected" solely based on the absence of a valid merged_at timestamp is a critical limitation. This approach might mistakenly include PRs that were closed due to administrative reasons, such as repository maintenance or archival, rather than actual technical flaws in the AI-generated code.
 
