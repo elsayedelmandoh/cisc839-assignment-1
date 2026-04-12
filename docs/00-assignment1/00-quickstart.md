@@ -1,9 +1,6 @@
 # Assignment 1: Analyzing Review Effort in Human vs. Agentic Pull Requests
 
-Recent studies in software engineering suggest that AI-generated pull requests may alter
-how code review is performed. In this assignment, you will analyze GitHub pull request data
-to investigate whether agentic contributions require different levels of review effort
-compared to human-authored contributions.
+Recent studies in software engineering suggest that AI-generated pull requests may alter how code review is performed. In this assignment, you will analyze GitHub pull request data to investigate whether agentic contributions require different levels of review effort compared to human-authored contributions.
 
 # Dataset:
 Mining Challenge - [link](https://2026.msrconf.org/track/msr-2026-mining-challenge#Call-for-Mining-Challenge-Papers)
