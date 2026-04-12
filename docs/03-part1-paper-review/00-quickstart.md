@@ -1,6 +1,6 @@
 # Part 1: Paper Review (20%)
 
-Select one paper from the list below and write a short review.
+## Select one paper from the list below and write a short review.
 
 Papers accepted to the MSR’26 mining challenging track:
 
@@ -21,12 +21,12 @@ Review Responses
     - [arxiv](https://arxiv.org/abs/2601.19287)
     - [pdf](https://arxiv.org/pdf/2601.19287)
 
-## selected paper: paper 5: Understanding Dominant Themes in Reviewing Agentic AI-authored Code
+
+selected paper: paper 05: Understanding Dominant Themes in Reviewing Agentic AI-authored Code
 
 ## Your review should answer the following questions using your own words:
 
-1. What are the main analytical questions answered in this paper? Do you think these are
-well-formulated analytical questions? Explain your reasoning.
+1. What are the main analytical questions answered in this paper? Do you think these are well-formulated analytical questions? Explain your reasoning.
 
 2. How do the authors prepare the data to answer their analytical questions?
 

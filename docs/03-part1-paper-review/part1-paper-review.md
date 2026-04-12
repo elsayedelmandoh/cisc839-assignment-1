@@ -1,7 +1,6 @@
 # Paper 05 Review: Understanding Dominant Themes in Reviewing Agentic AI-authored Code
 
-Q1: What are the main analytical questions answered in this paper? Do you think these are
-well-formulated analytical questions? Explain your reasoning.
+Q1: What are the main analytical questions answered in this paper? Do you think these are well-formulated analytical questions? Explain your reasoning.
 
 The paper addresses three main research questions [1]:
 - RQ1: How accurately can LLMs annotate themes of code reviews commented on Agentic PRs?
