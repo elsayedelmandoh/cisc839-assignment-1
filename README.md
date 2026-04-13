@@ -1,4 +1,4 @@
-# cisc839-assignment-1
+# cisc839-assignment-1 -- review effort analysis of agentic pull requests
 
 [![GitHub](https://img.shields.io/badge/GitHub-cisc839--assignment--1-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elsayedelmandoh/cisc839-assignment-1)
 [![X](https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aangpy)
