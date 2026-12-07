@@ -1,48 +1,48 @@
-# cisc839-assignment-1 -- review effort analysis of agentic pull requests
+# CISC839 Assignment 1 -- Review Effort Analysis of Agentic Pull Requests
 
-## table of contents
+## Table of Contents
 
-- [overview](#overview)
-- [key features](#key-features)
-- [setup](#setup)
-- [usage](#usage)
-- [deliverables](#deliverables)
-- [references](#references)
-- [contributing](#contributing)
-- [author](#author)
+- [Overview](#overview)
+- [Key features](#key-features)
+- [Setup](#setup)
+- [Usage](#usage)
+- [Deliverables](#deliverables)
+- [References](#references)
+- [Contributing](#contributing)
+- [Author](#author)
 
-## overview
+## Overview
 
-code reviewers spend significant effort on agentic (ai-authored) pull requests, but it is unclear whether that effort differs from human-authored prs. this project analyzes 27,640 merged prs from the aidev-pop dataset (msr'26 mining challenge) to answer: do agentic prs require more review effort than human prs?
+Code reviewers spend significant effort on agentic (AI-authored) pull requests, but it is unclear whether that effort differs from human-authored PRs. This project analyzes 27,640 merged PRs from the AIDev-pop dataset (MSR'26 mining challenge) to answer: do agentic PRs require more review effort than human PRs?
 
-the pipeline runs five staged analyses -- rq refinement, eda, hypothesis testing, ols regression, and a genai-augmented reanalysis -- using standard statistical methods (mann-whitney u, cliff's delta, statsmodels ols) on real github pr data.
+The pipeline runs five staged analyses -- RQ refinement, EDA, hypothesis testing, OLS regression, and a GenAI-augmented reanalysis -- using standard statistical methods (Mann-Whitney U, Cliff's delta, statsmodels OLS) on real GitHub PR data.
 
-the analysis finds agentic prs merge significantly faster overall (p < 0.001, cliff's delta = -0.581), with copilot as the sole exception, requiring more review effort than human prs by all three measures. the genai-augmented pipeline (part 3) adds task-type controls, reducing omitted variable bias and increasing model r-squared from 0.142 to 0.156.
+The analysis finds agentic PRs merge significantly faster overall (p < 0.001, Cliff's delta = -0.581), with Copilot as the sole exception, requiring more review effort than human PRs by all three measures. The GenAI-augmented pipeline (Part 3) adds task-type controls, reducing omitted variable bias and increasing model R-squared from 0.142 to 0.156.
 
-## key features
+## Key features
 
-- **end-to-end pipeline:** five notebooks cover rq refinement, eda, hypothesis testing, regression, and summary -- each notebook is independently runnable after setup.
-- **non-parametric testing with effect size:** mann-whitney u + cliff's delta reported for overall and per-agent comparisons, with bonferroni correction for multiple tests.
-- **ols regression with model comparison:** two baseline models (binary + per-agent) and three genai-augmented models, with model design rationale and diagnostic notes (jarque-bera).
-- **honest data limitations:** human pr review data is structurally absent in aidev; the report documents the fillna(0) directional bias and proposes the correct fix.
-- **reproducible replication package:** all notebooks, source code, preprocessed data, and ai prompt log packaged in a single zip.
+- **End-to-end pipeline:** Five notebooks cover RQ refinement, EDA, hypothesis testing, regression, and summary -- each notebook is independently runnable after setup.
+- **Non-parametric testing with effect size:** Mann-Whitney U + Cliff's delta reported for overall and per-agent comparisons, with Bonferroni correction for multiple tests.
+- **OLS regression with model comparison:** Two baseline models (binary + per-agent) and three GenAI-augmented models, with model design rationale and diagnostic notes (Jarque-Bera).
+- **Honest data limitations:** Human PR review data is structurally absent in AIDev; the report documents the fillna(0) directional bias and proposes the correct fix.
+- **Reproducible replication package:** All notebooks, source code, preprocessed data, and AI prompt log packaged in a single zip.
 
-## setup
+## Setup
 
-### 0. prerequisites
+### 0. Prerequisites
 
-- [git](https://git-scm.com/)
-- [anaconda](https://www.anaconda.com/) or miniconda
-- python 3.12
+- [Git](https://git-scm.com/)
+- [Anaconda](https://www.anaconda.com/) or Miniconda
+- Python 3.12
 
-### 1. clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/elsayedelmandoh/cisc839-assignment-1
 cd cisc839-assignment-1
 ```
 
-### 2. create conda environment
+### 2. Create conda environment
 
 ```bash
 conda create -n dataqueens python=3.12 -y
@@ -51,37 +51,37 @@ conda install pip -y
 pip install -r requirements.txt
 ```
 
-### 3. environment variables
+### 3. Environment variables
 
-create a `.env` file at the project root (see `.env.example` for required keys):
+Create a `.env` file at the project root (see `.env.example` for required keys):
 
 ```bash
 HF_TOKEN=your_huggingface_token_here
 ```
 
-a huggingface token is required to download the aidev-pop dataset in `00-quickstart.ipynb`.
+A Hugging Face token is required to download the AIDev-pop dataset in `00-quickstart.ipynb`.
 
-## usage
+## Usage
 
-run the notebooks in order:
+Run the notebooks in order:
 
 ```bash
 jupyter notebook
 ```
 
-| notebook | task |
+| Notebook | Task |
 |----------|------|
-| `00-quickstart.ipynb` | pipeline setup -- loads raw aidev-pop tables and saves `data/analysis_ready_prs.parquet`. **run this first.** |
-| `01-part2-task1-refine-research-question.ipynb` | rq refinement, metric selection, scope definition |
-| `02-part2-task2-exploratory-data-analysis.ipynb` | eda -- 3 visualizations + descriptive stats table |
-| `03-part2-task3-hypothesis-testing.ipynb` | mann-whitney u + cliff's delta, per-agent bonferroni |
-| `04-part2-task4-regression-analysis.ipynb` | ols regression -- binary and per-agent models |
-| `05-part2-task5-summary.ipynb` | key findings + limitations |
-| `06-part3-task1-ai-usage.ipynb` | ai usage documentation (part 2 vs part 3 roles) |
-| `07-part3-task2-comparison.ipynb` | genai-augmented pipeline -- task-type + log-stars controls |
-| `08-bonus.ipynb` | non-trivial ai mistake analysis (fillna directional bias) |
+| `00-quickstart.ipynb` | Pipeline setup -- loads raw AIDev-pop tables and saves `data/analysis_ready_prs.parquet`. **Run this first.** |
+| `01-part2-task1-refine-research-question.ipynb` | RQ refinement, metric selection, scope definition |
+| `02-part2-task2-exploratory-data-analysis.ipynb` | EDA -- 3 visualizations + descriptive stats table |
+| `03-part2-task3-hypothesis-testing.ipynb` | Mann-Whitney U + Cliff's delta, per-agent Bonferroni |
+| `04-part2-task4-regression-analysis.ipynb` | OLS regression -- binary and per-agent models |
+| `05-part2-task5-summary.ipynb` | Key findings + limitations |
+| `06-part3-task1-ai-usage.ipynb` | AI usage documentation (Part 2 vs Part 3 roles) |
+| `07-part3-task2-comparison.ipynb` | GenAI-augmented pipeline -- task-type + log-stars controls |
+| `08-bonus.ipynb` | Non-trivial AI mistake analysis (fillna directional bias) |
 
-## deliverables
+## Deliverables
 
 ```
 docs/02-deliverables/
@@ -90,27 +90,27 @@ docs/02-deliverables/
   AI_Prompt_Log_Elmandoua_elsayed.xlsx     -- ai prompt log (purpose, prompt, how used)
 ```
 
-## references
+## References
 
-full references are in [`docs/00-assignment1/01-references.md`](docs/00-assignment1/01-references.md).
+Full references are in [`docs/00-assignment1/01-references.md`](docs/00-assignment1/01-references.md).
 
-| # | reference |
+| # | Reference |
 |---|-----------|
-| [1] | hao li et al. *aidev: studying ai coding agents on github*. arXiv:2602.09185. [dataset](https://huggingface.co/datasets/hao-li/AIDev) |
-| [2] | hao li et al. *the rise of ai teammates in software engineering (se) 3.0*. arXiv:2507.15003 |
-| [3] | *understanding dominant themes in reviewing agentic ai-authored code* (paper 05, msr'26). arXiv:2601.19287 |
-| [4] | cisc839 assignment 1 spec. queen's university, 2026 |
+| [1] | Hao Li et al. *AIDev: Studying AI Coding Agents on GitHub*. arXiv:2602.09185. [Dataset](https://huggingface.co/datasets/hao-li/AIDev) |
+| [2] | Hao Li et al. *The Rise of AI Teammates in Software Engineering (SE) 3.0*. arXiv:2507.15003 |
+| [3] | *Understanding Dominant Themes in Reviewing Agentic AI-Authored Code* (paper 05, MSR'26). arXiv:2601.19287 |
+| [4] | CISC839 Assignment 1 spec. Queen's University, 2026 |
 
-## contributing
+## Contributing
 
-contributions are welcome. to contribute:
+Contributions are welcome. To contribute:
 
-1. fork the repository.
-2. create a branch (`git checkout -b feature/my-change`).
-3. commit with clear messages (`git commit -m 'add some feature'`).
-4. push to your fork (`git push origin feature/my-change`).
-5. open a pull request.
+1. Fork the repository.
+2. Create a branch (`git checkout -b feature/my-change`).
+3. Commit with clear messages (`git commit -m 'add some feature'`).
+4. Push to your fork (`git push origin feature/my-change`).
+5. Open a pull request.
 
 ## Author
 
-elsayed elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
