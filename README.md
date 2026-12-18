@@ -101,6 +101,10 @@ Full references are in [`docs/00-assignment1/01-references.md`](docs/00-assignme
 | [3] | *Understanding Dominant Themes in Reviewing Agentic AI-Authored Code* (paper 05, MSR'26). arXiv:2601.19287 |
 | [4] | CISC839 Assignment 1 spec. Queen's University, 2026 |
 
+## Kaggle Notebook
+
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/review-effort-agentic-vs-human-prs - the review-effort comparison, the effect sizes and the two OLS models, run end to end on Kaggle.
+
 ## Contributing
 
 Contributions are welcome. To contribute:
