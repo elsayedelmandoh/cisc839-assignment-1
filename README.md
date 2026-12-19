@@ -1,5 +1,7 @@
 # CISC839 Assignment 1 -- Review Effort Analysis of Agentic Pull Requests
 
+Weights & Biases: [review-effort-agentic-vs-human-prs](https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-agentic-vs-human-prs) - the logged run.
+
 ## Table of Contents
 
 - [Overview](#overview)
