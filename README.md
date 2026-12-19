@@ -1,7 +1,5 @@
 # CISC839 Assignment 1 -- Review Effort Analysis of Agentic Pull Requests
 
-Weights & Biases: [review-effort-agentic-vs-human-prs](https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-agentic-vs-human-prs) - the logged run.
-
 ## Table of Contents
 
 - [Overview](#overview)
@@ -28,6 +26,8 @@ The analysis finds agentic PRs merge significantly faster overall (p < 0.001, Cl
 - **OLS regression with model comparison:** Two baseline models (binary + per-agent) and three GenAI-augmented models, with model design rationale and diagnostic notes (Jarque-Bera).
 - **Honest data limitations:** Human PR review data is structurally absent in AIDev; the report documents the fillna(0) directional bias and proposes the correct fix.
 - **Reproducible replication package:** All notebooks, source code, preprocessed data, and AI prompt log packaged in a single zip.
+
+Weights & Biases: [review-effort-agentic-vs-human-prs](https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-agentic-vs-human-prs) - the logged run.
 
 ## Setup
 
