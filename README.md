@@ -40,7 +40,7 @@ Weights & Biases: [review-effort-agentic-vs-human-prs](https://forge.coreweave.c
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/elsayedelmandoh/cisc839-assignment-1
+git clone https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs
 cd cisc839-assignment-1
 ```
 
